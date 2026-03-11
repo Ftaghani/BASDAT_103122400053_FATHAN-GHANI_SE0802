@@ -1,0 +1,9 @@
+SQL> --nama:fathan_ghani
+SQL> --nim:103122400053
+SQL> desc kategori_b;
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ ID_KATEGORI                               NOT NULL CHAR(5)
+ KATEGORI                                           VARCHAR2(60)
+
+SQL> SPOOL off
